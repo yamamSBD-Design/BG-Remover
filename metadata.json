@@ -1,0 +1,5 @@
+{
+  "name": "Product Photo Magic",
+  "description": "Remove backgrounds and clean up product photos using text instructions.",
+  "requestFramePermissions": []
+}
